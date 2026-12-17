@@ -25,53 +25,53 @@ I'm always happy to connect with other developers and tech professionals to shar
 - CI/CD (GitHub Actions)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C207%20hrs%2019%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C208%20hrs%2010%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-TypeScript               11 hrs 4 mins       ████████░░░░░░░░░░░░░░░░░   33.71 % 
-JavaScript               7 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   21.83 % 
-Markdown                 6 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   20.74 % 
-Other                    2 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.16 % 
-Text                     1 hr 46 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
+TypeScript               7 hrs 35 mins       ██████░░░░░░░░░░░░░░░░░░░   25.56 % 
+JavaScript               7 hrs 10 mins       ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
+Markdown                 6 hrs 38 mins       ██████░░░░░░░░░░░░░░░░░░░   22.37 % 
+Other                    3 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.88 % 
+Text                     1 hr 40 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
 
 🔥 Editors: 
-Claude Code              31 hrs 25 mins      ████████████████████████░   95.68 % 
-Opencode Cli             1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 % 
-VS Code                  17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
+Claude Code              28 hrs 15 mins      ████████████████████████░   95.22 % 
+Opencode Cli             1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
+VS Code                  17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
 
 💻 Operating System: 
-Linux                    32 hrs 50 mins      █████████████████████████   100.00 % 
+Linux                    29 hrs 40 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 32 hrs 37 mins (99.37%)
+⏱ AI Coding Time: 29 hrs 27 mins (99.3%)
 
-✍️ 29,127 lines written by AI, 13 lines written by hand (99.96% AI-written)
+✍️ 27,594 lines written by AI, 13 lines written by hand (99.95% AI-written)
 
-🔤 27,828,880 Input Tokens, 6,267,124 Output Tokens
+🔤 25,403,790 Input Tokens, 5,893,677 Output Tokens
 
-💵 $511.69 Estimated AI Cost This Week
+💵 $483.50 Estimated AI Cost This Week
 
-🧠 100 AI Sessions, 730 AI Prompts
+🧠 84 AI Sessions, 662 AI Prompts
 
-Opus                     28,677 lines        ███████████████████████░░   93.67 % 
-DeepSeek                 1,823 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
-Opencode-Cli             73 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
-Fable                    42 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+Opus                     26,809 lines        ███████████████████████░░   93.26 % 
+DeepSeek                 1,823 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.34 % 
+Opencode-Cli             73 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+Fable                    42 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.96% of written lines came from AI
-📚 Verbose Prompter — average 2,015 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+🤖 AI-Driven — 99.95% of written lines came from AI
+📚 Verbose Prompter — average 2,052 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
 🚀 High AI Trust — 0.08% of changed lines were hand-edited
 ```
 
 
- Last Updated on 16/12/2026 10:51:11 UTC
+ Last Updated on 17/12/2026 04:23:04 UTC
 <!--END_SECTION:waka-->
