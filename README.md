@@ -31,45 +31,45 @@ I'm always happy to connect with other developers and tech professionals to shar
 
 ```text
 💬 Programming Languages: 
-TypeScript               7 hrs 17 mins       ███████████░░░░░░░░░░░░░░   42.51 % 
-Markdown                 2 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.42 % 
-Other                    1 hr 59 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
-Text                     1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.93 % 
-JavaScript               49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
+TypeScript               4 hrs 40 mins       ███████████░░░░░░░░░░░░░░   42.54 % 
+Markdown                 1 hr 35 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.47 % 
+Other                    1 hr 31 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
+Bash                     45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.89 % 
+Python                   34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
 
 🔥 Editors: 
-Claude Code              17 hrs 3 mins       █████████████████████████   99.51 % 
-VS Code                  5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+Claude Code              10 hrs 55 mins      █████████████████████████   99.29 % 
+VS Code                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
 
 💻 Operating System: 
-Linux                    17 hrs 8 mins       █████████████████████████   100.00 % 
+Linux                    11 hrs              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 3 mins (99.52%)
+⏱ AI Coding Time: 10 hrs 55 mins (99.29%)
 
-✍️ 15,036 lines written by AI, 308 lines written by hand (97.99% AI-written)
+✍️ 7,847 lines written by AI, 308 lines written by hand (96.22% AI-written)
 
-🔤 15,122,403 Input Tokens, 3,226,662 Output Tokens
+🔤 8,897,346 Input Tokens, 1,750,651 Output Tokens
 
-💵 $261.84 Estimated AI Cost This Week
+💵 $160.43 Estimated AI Cost This Week
 
-🧠 43 AI Sessions, 465 AI Prompts
+🧠 18 AI Sessions, 321 AI Prompts
 
-Opus                     15,967 lines        ████████████████████████░   97.31 % 
-Sonnet                   441 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.69 % 
+Opus                     8,485 lines         ████████████████████████░   95.06 % 
+Sonnet                   441 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.99% of written lines came from AI
-📚 Verbose Prompter — average 1,619 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
-🚀 High AI Trust — 1.85% of changed lines were hand-edited
+🤖 AI-Driven — 96.22% of written lines came from AI
+📄 Detailed Prompter — average 1,458 characters per prompt
+🔁 Iterative Prompter — average 18 prompts per session
+🚀 High AI Trust — 3.36% of changed lines were hand-edited
 ```
 
 
- Last Updated on 22/12/2026 05:15:15 UTC
+ Last Updated on 23/12/2026 04:32:04 UTC
 <!--END_SECTION:waka-->
