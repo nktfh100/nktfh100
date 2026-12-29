@@ -25,51 +25,51 @@ I'm always happy to connect with other developers and tech professionals to shar
 - CI/CD (GitHub Actions)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C246%20hrs%2014%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C252%20hrs%2050%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Rust                     8 hrs 14 mins       ███████░░░░░░░░░░░░░░░░░░   29.03 % 
-Markdown                 6 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   24.09 % 
-Text                     4 hrs 34 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.08 % 
-Other                    4 hrs 22 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
-TypeScript               2 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
+Markdown                 10 hrs 39 mins      ████████░░░░░░░░░░░░░░░░░   30.37 % 
+Rust                     8 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   23.49 % 
+Other                    5 hrs 36 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.96 % 
+Text                     4 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.01 % 
+TypeScript               2 hrs 26 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.97 % 
 
 🔥 Editors: 
-Claude Code              27 hrs 51 mins      █████████████████████████   98.07 % 
-VS Code                  32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
+Claude Code              34 hrs 16 mins      ████████████████████████░   97.66 % 
+VS Code                  49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
 
 💻 Operating System: 
-Linux                    28 hrs 24 mins      █████████████████████████   100.00 % 
+Linux                    35 hrs 6 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs (98.59%)
+⏱ AI Coding Time: 34 hrs 36 mins (98.58%)
 
-✍️ 12,878 lines written by AI, 68 lines written by hand (99.47% AI-written)
+✍️ 15,937 lines written by AI, 74 lines written by hand (99.54% AI-written)
 
-🔤 16,029,316 Input Tokens, 3,296,009 Output Tokens
+🔤 20,084,870 Input Tokens, 4,012,191 Output Tokens
 
-💵 $251.00 Estimated AI Cost This Week
+💵 $298.49 Estimated AI Cost This Week
 
-🧠 37 AI Sessions, 524 AI Prompts
+🧠 58 AI Sessions, 809 AI Prompts
 
-Opus                     14,721 lines        █████████████████████████   99.85 % 
-Sonnet                   22 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
-Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     17,560 lines        ████████████████████████░   97.67 % 
+Sonnet                   371 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+Fable                    47 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.47% of written lines came from AI
-📄 Detailed Prompter — average 668 characters per prompt
+🤖 AI-Driven — 99.54% of written lines came from AI
+📄 Detailed Prompter — average 581 characters per prompt
 🔁 Iterative Prompter — average 14 prompts per session
-🚀 High AI Trust — 0.55% of changed lines were hand-edited
+🚀 High AI Trust — 0.51% of changed lines were hand-edited
 ```
 
 
- Last Updated on 28/12/2026 04:24:35 UTC
+ Last Updated on 29/12/2026 05:40:23 UTC
 <!--END_SECTION:waka-->
